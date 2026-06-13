@@ -1,4 +1,8 @@
 .env
+daily_metrics.json
+evolab_summary.json
+diagnostic_results.json
+sleep.json
 venv/
 activities.json
 __pycache__/
