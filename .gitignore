@@ -1,0 +1,5 @@
+.env
+venv/
+activities.json
+__pycache__/
+*.pyc
